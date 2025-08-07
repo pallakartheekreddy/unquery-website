@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  unquery-app:
+    container_name: unquery-backend
+    image: pallakartheekreddy/unquery-website:v1
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      # SMTP Configuration - these should be set via .env file or environment variables
+      - SMTP_HOST=${SMTP_HOST:-smtp.gmail.com}
+      - SMTP_PORT=${SMTP_PORT:-587}
+      - SMTP_USER=${SMTP_USER}
+      - SMTP_PASS=${SMTP_PASS}
+      - SMTP_FROM=${SMTP_FROM}
+      - ADMIN_EMAIL=${ADMIN_EMAIL}
+      - SANDBOX_URL=${SANDBOX_URL}
+    env_file:
+      - .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://localhost:3000/api/health', (res) => { process.exit(res.statusCode === 200 ? 0 : 1) })"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - unquery-network
+
+networks:
+  unquery-network:
+    driver: bridge
+
+volumes:
+  app-data: 
