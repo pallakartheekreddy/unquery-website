@@ -3,7 +3,7 @@ version: '3.8'
 services:
   unquery-app:
     container_name: unquery-backend
-    image: pallakartheekreddy/unquery-website:v1
+    image: sanketikahub/unquery-website:v0.0.5
     ports:
       - "3000:3000"
     environment:

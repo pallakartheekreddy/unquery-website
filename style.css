@@ -18,12 +18,12 @@
 }
 
 .app-bar-content {
-  max-width: 1280px;
+  max-width: 1440px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 108px;
+  padding: 0 120px;
   height: 80px;
 }
 
@@ -45,12 +45,20 @@
 }
 
 .nav-link {
-  font-family: "Montserrat", Helvetica;
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  leading-trim: NONE;
+  line-height: 18px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  /* font-family: "Montserrat", Helvetica;
   font-weight: 600;
   color: #ffffff;
-  font-size: 20px;
+  font-size: 0px;
   text-decoration: none;
-  transition: color 0.3s ease;
+  transition: color 0.3s ease; */
 }
 
 .nav-link:hover {
@@ -90,14 +98,14 @@
 .unquery-landing-page .div {
   background-color: #ffffff;
   overflow: hidden;
-  width: 1280px;
+  width: 1440px;
   height: 5059px;
   position: relative;
 }
 
 .unquery-landing-page .rectangle {
   position: absolute;
-  width: 1280px;
+  width: 1440px;
   height: 416px;
   top: 2766px;
   left: 0;
@@ -113,7 +121,7 @@
   width: 167px;
   height: 217px;
   top: 992px;
-  left: 565px;
+  left: 624px;
 }
 
 .unquery-landing-page .rectangle-2 {
@@ -121,7 +129,7 @@
   width: 252px;
   height: 247px;
   top: 921px;
-  left: 108px;
+  left: 120px;
   background-color: #ffffff;
   border-radius: 26px;
   box-shadow: 2px 2px 24px #0000001a;
@@ -132,7 +140,7 @@
   width: 504px;
   height: 492px;
   top: 2524px;
-  left: 108px;
+  left: 120px;
   background-color: #ffffff;
   border-radius: 26px;
   box-shadow: 2px 2px 34px #0000001a;
@@ -143,7 +151,7 @@
   width: 504px;
   height: 492px;
   top: 2524px;
-  left: 108px;
+  left: 120px;
   border-radius: 26px;
   box-shadow: 2px 2px 34px #0000001a;
   background: linear-gradient(
@@ -158,7 +166,7 @@
   width: 504px;
   height: 492px;
   top: 2524px;
-  left: 668px;
+  left: 816px;
   background-color: #ffffff;
   border-radius: 26px;
   box-shadow: 2px 2px 34px #0000001a;
@@ -169,7 +177,7 @@
   width: 504px;
   height: 492px;
   top: 2524px;
-  left: 668px;
+  left: 816px;
   border-radius: 26px;
   box-shadow: 2px 2px 34px #0000001a;
   background: linear-gradient(
@@ -184,7 +192,7 @@
   width: 252px;
   height: 247px;
   top: 921px;
-  left: 649px;
+  left: 752px;
   background-color: #ffffff;
   border-radius: 26px;
   box-shadow: 2px 2px 24px #0000001a;
@@ -195,7 +203,7 @@
   width: 252px;
   height: 247px;
   top: 921px;
-  left: 379px;
+  left: 436px;
   background-color: #ffffff;
   border-radius: 26px;
   box-shadow: 2px 2px 24px #0000001a;
@@ -206,7 +214,7 @@
   width: 252px;
   height: 247px;
   top: 921px;
-  left: 920px;
+  left: 1068px;
   background-color: #ffffff;
   border-radius: 26px;
   box-shadow: 2px 2px 24px #0000001a;
@@ -214,7 +222,7 @@
 
 .unquery-landing-page .mask-group {
   position: absolute;
-  width: 1280px;
+  width: 1440px;
   height: 694px;
   top: 0;
   left: 0;
@@ -238,9 +246,9 @@
 
 .unquery-landing-page .reimagine-data {
   position: absolute;
-  width: 1199px;
+  width: 1200px;
   top: 195px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: transparent;
@@ -263,7 +271,7 @@
   position: absolute;
   width: 746px;
   top: 369px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 600;
   color: #ffffff;
@@ -283,7 +291,7 @@
   width: 300px;
   height: 54px;
   top: 512px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -311,7 +319,7 @@
   position: absolute;
   width: 252px;
   top: 526px;
-  left: 541px;
+  left: 553px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -332,7 +340,7 @@
   width: 54px;
   height: 54px;
   top: 512px;
-  left: 476px;
+  left: 488px;
   text-decoration: none;
   cursor: pointer;
   transition: all 0.3s ease;
@@ -387,9 +395,9 @@
 
 .unquery-landing-page .text-wrapper-7 {
   position: absolute;
-  width: 847px;
+  width: 1200px;
   top: 743px;
-  left: 217px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222374;
@@ -401,9 +409,9 @@
 
 .unquery-landing-page .text-wrapper-8 {
   position: absolute;
-  width: 847px;
+  width: 1200px;
   top: 2399px;
-  left: 208px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222374;
@@ -415,9 +423,9 @@
 
 .unquery-landing-page .text-wrapper-9 {
   position: absolute;
-  width: 903px;
+  width: 1200px;
   top: 785px;
-  left: 189px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -429,9 +437,9 @@
 
 .unquery-landing-page .text-wrapper-10 {
   position: absolute;
-  width: 903px;
+  width: 1200px;
   top: 2441px;
-  left: 180px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -445,7 +453,7 @@
   position: absolute;
   width: 233px;
   top: 991px;
-  left: 118px;
+  left: 130px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222222;
@@ -460,7 +468,7 @@
   position: absolute;
   width: 272px;
   top: 2557px;
-  left: 142px;
+  left: 154px;
   background: linear-gradient(
     90deg,
     rgba(0, 209, 202, 1) 0%,
@@ -483,7 +491,7 @@
   position: absolute;
   width: 224px;
   top: 1034px;
-  left: 122px;
+  left: 134px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -497,7 +505,7 @@
   position: absolute;
   width: 380px;
   top: 2615px;
-  left: 164px;
+  left: 176px;
   font-family: "Montserrat", Helvetica;
   font-weight: 400;
   color: transparent;
@@ -527,7 +535,7 @@
   position: absolute;
   width: 199px;
   top: 991px;
-  left: 405px;
+  left: 456px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222222;
@@ -541,7 +549,7 @@
   position: absolute;
   width: 199px;
   top: 1034px;
-  left: 405px;
+  left: 456px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -555,7 +563,7 @@
   position: absolute;
   width: 369px;
   top: 2615px;
-  left: 724px;
+  left: 876px;
   font-family: "Montserrat", Helvetica;
   font-weight: 400;
   color: transparent;
@@ -568,7 +576,7 @@
   position: absolute;
   width: 182px;
   top: 991px;
-  left: 684px;
+  left: 785px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222222;
@@ -582,7 +590,7 @@
   position: absolute;
   width: 211px;
   top: 1034px;
-  left: 669px;
+  left: 770px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -596,7 +604,7 @@
   position: absolute;
   width: 183px;
   top: 991px;
-  left: 954px;
+  left: 1102px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222222;
@@ -610,7 +618,7 @@
   position: absolute;
   width: 185px;
   top: 1034px;
-  left: 953px;
+  left: 1101px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -625,7 +633,7 @@
   width: 100px;
   height: 100px;
   top: 870px;
-  left: 725px;
+  left: 828px;
   border-radius: 50px;
   background: linear-gradient(
     146deg,
@@ -639,7 +647,7 @@
   width: 100px;
   height: 100px;
   top: 870px;
-  left: 455px;
+  left: 512px;
   border-radius: 50px;
   background: linear-gradient(
     155deg,
@@ -653,7 +661,7 @@
   width: 100px;
   height: 100px;
   top: 870px;
-  left: 184px;
+  left: 196px;
   border-radius: 50px;
   background: linear-gradient(
     155deg,
@@ -667,7 +675,7 @@
   width: 43px;
   height: 43px;
   top: 898px;
-  left: 483px;
+  left: 537px;
 }
 
 .unquery-landing-page .ellipse-5 {
@@ -675,7 +683,7 @@
   width: 100px;
   height: 100px;
   top: 870px;
-  left: 996px;
+  left: 1144px;
   border-radius: 50px;
   background: linear-gradient(
     153deg,
@@ -689,7 +697,7 @@
   width: 37px;
   height: 38px;
   top: 901px;
-  left: 757px;
+  left: 860px;
 }
 
 .unquery-landing-page .insights-svgrepo-com {
@@ -697,7 +705,7 @@
   width: 39px;
   height: 39px;
   top: 901px;
-  left: 1027px;
+  left: 1175px;
 }
 
 .unquery-landing-page .processor-svgrepo {
@@ -705,12 +713,12 @@
   width: 38px;
   height: 38px;
   top: 901px;
-  left: 215px;
+  left: 227px;
 }
 
 .unquery-landing-page .luke-jones {
   position: absolute;
-  width: 945px;
+  width: 1105px;
   height: 602px;
   top: 1742px;
   left: 335px;
@@ -719,7 +727,7 @@
 
 .unquery-landing-page .luke-jones-2 {
   position: absolute;
-  width: 630px;
+  width: 790px;
   height: 642px;
   top: 1702px;
   left: 1px;
@@ -727,7 +735,7 @@
 
 .unquery-landing-page .rectangle-13 {
   position: absolute;
-  width: 1280px;
+  width: 1440px;
   height: 1104px;
   top: 1240px;
   left: 0;
@@ -743,7 +751,7 @@
 
 .unquery-landing-page .rectangle-14 {
   position: absolute;
-  width: 1280px;
+  width: 1440px;
   height: 286px;
   top: 3973px;
   left: 0;
@@ -758,7 +766,7 @@
   position: absolute;
   width: 458px;
   top: 1313px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -772,7 +780,7 @@
   position: absolute;
   width: 458px;
   top: 3249px;
-  left: 402px;
+  left: 491px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #222374;
@@ -784,9 +792,10 @@
 
 .unquery-landing-page .text-wrapper-25 {
   position: absolute;
-  width: 914px;
+  text-align: left;
+  width: 1200px;
   top: 1361px;
-  left: 108px;
+  left: -20px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #ffffff;
@@ -800,7 +809,7 @@
   position: absolute;
   width: 602px;
   top: 3290px;
-  left: 339px;
+  left: 419px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #222222;
@@ -814,7 +823,7 @@
   position: absolute;
   width: 399px;
   top: 1521px;
-  left: 108px;
+  left: 120px;
   background: linear-gradient(
     90deg,
     rgba(0, 192, 185, 1) 0%,
@@ -837,7 +846,7 @@
   position: absolute;
   width: 328px;
   top: 1521px;
-  left: 649px;
+  left: 816px;
   background: linear-gradient(
     90deg,
     rgba(0, 239, 231, 1) 0%,
@@ -860,7 +869,7 @@
   position: absolute;
   width: 426px;
   top: 1771px;
-  left: 108px;
+  left: 120px;
   background: linear-gradient(
     90deg,
     rgba(0, 239, 231, 1) 0%,
@@ -882,7 +891,7 @@
   position: absolute;
   width: 341px;
   top: 1771px;
-  left: 650px;
+  left: 816px;
   background: linear-gradient(
     90deg,
     rgba(0, 239, 231, 1) 0%,
@@ -904,7 +913,7 @@
   position: absolute;
   width: 296px;
   top: 2021px;
-  left: 108px;
+  left: 120px;
   background: linear-gradient(
     90deg,
     rgba(0, 239, 231, 1) 0%,
@@ -926,7 +935,7 @@
   position: absolute;
   width: 407px;
   top: 1559px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #ffffff;
@@ -939,7 +948,7 @@
   position: absolute;
   width: 470px;
   top: 1559px;
-  left: 650px;
+  left: 816px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #ffffff;
@@ -952,7 +961,7 @@
   position: absolute;
   width: 343px;
   top: 1809px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #ffffff;
@@ -965,7 +974,7 @@
   position: absolute;
   width: 470px;
   top: 1809px;
-  left: 650px;
+  left: 816px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #ffffff;
@@ -978,7 +987,7 @@
   position: absolute;
   width: 434px;
   top: 2059px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #ffffff;
@@ -992,7 +1001,7 @@
   width: 48px;
   height: 48px;
   top: 1444px;
-  left: 108px;
+  left: 120px;
   background-color: #01bfb9;
   border-radius: 24px;
 }
@@ -1002,7 +1011,7 @@
   width: 48px;
   height: 48px;
   top: 1444px;
-  left: 650px;
+  left: 816px;
   background-color: #01bfb9;
   border-radius: 24px;
 }
@@ -1010,7 +1019,7 @@
 .unquery-landing-page .text-wrapper-37 {
   position: absolute;
   top: 1455px;
-  left: 128px;
+  left: 140px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -1023,7 +1032,7 @@
 
 .unquery-landing-page .text-wrapper-38 {
   top: 1455px;
-  left: 668px;
+  left: 834px;
   position: absolute;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
@@ -1040,7 +1049,7 @@
   width: 48px;
   height: 48px;
   top: 1694px;
-  left: 108px;
+  left: 120px;
   background-color: #01bfb9;
   border-radius: 24px;
 }
@@ -1050,14 +1059,14 @@
   width: 48px;
   height: 48px;
   top: 1694px;
-  left: 650px;
+  left: 816px;
   background-color: #01bfb9;
   border-radius: 24px;
 }
 
 .unquery-landing-page .text-wrapper-39 {
   top: 1705px;
-  left: 125px;
+  left: 137px;
   position: absolute;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
@@ -1074,14 +1083,14 @@
   width: 48px;
   height: 48px;
   top: 1944px;
-  left: 108px;
+  left: 120px;
   background-color: #01bfb9;
   border-radius: 24px;
 }
 
 .unquery-landing-page .text-wrapper-40 {
   top: 1955px;
-  left: 125px;
+  left: 137px;
   position: absolute;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
@@ -1095,7 +1104,7 @@
 
 .unquery-landing-page .text-wrapper-41 {
   top: 1705px;
-  left: 666px;
+  left: 832px;
   position: absolute;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
@@ -1132,7 +1141,7 @@
   width: 301px;
   height: 54px;
   top: 2214px;
-  left: 108px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -1161,7 +1170,7 @@
   width: 277px;
   height: 54px;
   top: 3072px;
-  left: 502px;
+  left: 582px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -1210,7 +1219,7 @@
   width: 10px;
   height: 10px;
   top: 2624px;
-  left: 702px;
+  left: 842px;
   background-color: #03cfcb;
   border-radius: 5px;
 }
@@ -1220,7 +1229,7 @@
   width: 10px;
   height: 10px;
   top: 2729px;
-  left: 702px;
+  left: 842px;
   background-color: #03cfcb;
   border-radius: 5px;
 }
@@ -1259,7 +1268,7 @@
   position: absolute;
   width: 272px;
   top: 2557px;
-  left: 702px;
+  left: 854px;
   background: linear-gradient(
     90deg,
     rgba(0, 209, 202, 1) 0%,
@@ -1280,17 +1289,17 @@
 
 .unquery-landing-page .element {
   position: absolute;
-  width: 988px;
+  width: 1200px;
   height: 556px;
   top: 3365px;
-  left: 145px;
+  left: 120px;
 }
 
 .unquery-landing-page .text-wrapper-45 {
   position: absolute;
-  width: 869px;
+  width: 1200px;
   top: 4028px;
-  left: 206px;
+  left: 120px;
   background: linear-gradient(
     90deg,
     rgba(2, 208, 203, 1) 0%,
@@ -1311,9 +1320,9 @@
 
 .unquery-landing-page .text-wrapper-46 {
   position: absolute;
-  width: 677px;
+  width: 1200px;
   top: 4080px;
-  left: 302px;
+  left: 120px;
   font-family: "Montserrat", Helvetica;
   font-weight: 500;
   color: #f5f5f5;
@@ -1331,7 +1340,7 @@
   width: 277px;
   height: 54px;
   top: 4149px;
-  left: 389px;
+  left: 582px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ffffff;
@@ -1360,7 +1369,7 @@
   position: absolute;
   width: 190px;
   top: 4163px;
-  left: 701px;
+  left: 894px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
   color: #ec8e1e;
@@ -1387,7 +1396,7 @@
 /* Contact Section Styles */
 .contact-section {
   position: absolute;
-  width: 1280px;
+  width: 1440px;
   height: 800px;
   top: 4259px;
   left: 0;
@@ -1400,25 +1409,27 @@
 }
 
 .contact-title {
+  width: 458px;
   font-family: "Montserrat", Helvetica;
   font-weight: 700;
-  font-size: 52px;
   color: #222374;
+  font-size: 32px;
   text-align: center;
-  margin-bottom: 20px;
   letter-spacing: 0;
-  line-height: 52px;
+  line-height: 26px;
 }
 
 .contact-subtitle {
   font-family: "Montserrat", Helvetica;
-  font-weight: 600;
-  font-size: 24px;
+  font-weight: 500;
   color: #222222;
+  font-size: 18px;
   text-align: center;
-  margin-bottom: 50px;
   letter-spacing: 0;
-  line-height: 37px;
+  line-height: 26px;
+  font-weight: 500;
+  margin-top: 10px;
+  margin-bottom: 40px;
 }
 
 .contact-form {
