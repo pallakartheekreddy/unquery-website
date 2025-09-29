@@ -1558,3 +1558,16 @@
 }
 
  
+/* Footer */
+.site-footer {
+  width: 100%;
+  text-align: center;
+  padding: 24px 16px;
+  background: #eeeeee;
+  color: #6b7590;
+  font-family: "Montserrat", Helvetica;
+  font-weight: 600;
+  font-size: 18px;
+  position: relative;
+  bottom: 0;
+}

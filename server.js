@@ -6,7 +6,7 @@ require('dotenv').config();
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const SANDBOX_URL = process.env.SANDBOX_URL || 'https://172.190.114.9.sslip.io';
+const SANDBOX_URL = process.env.SANDBOX_URL || 'https://sandbox.unquery.ai';
 const YOUTUBE_URL = 'https://www.youtube.com/embed/pTKjp3lKKwQ';
 
 // Middleware
